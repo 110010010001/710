@@ -30,7 +30,9 @@
     "dist:win": "npm run build && npm run builder -- --win",
     "dist:win:msi": "npm run build && npm run builder -- --win msi",
     "dist:win:nsis": "npm run build && npm run builder -- --win nsis",
+    "dist:win:portable": "npm run build && npm run builder -- --win portable",
     "dist:linux": "npm run build && npm run builder -- --linux AppImage deb rpm",
+    "test:desktop:portable": "node scripts/portable-smoke.mjs",
     "test:desktop": "node scripts/test-desktop.mjs",
     "test:desktop:all": "node scripts/test-desktop.mjs all",
     "test:desktop:dmg": "node scripts/test-desktop.mjs dmg",
@@ -258,6 +260,10 @@
       "shortcutName": "Hermes",
       "uninstallDisplayName": "Hermes",
       "warningsAsErrors": false
+    },
+    "portable": {
+      "artifactName": "RuyiHermesAgent-Portable-${version}-${arch}.${ext}",
+      "requestExecutionLevel": "user"
     }
   }
 }

@@ -189,3 +189,10 @@ apps/desktop/demo/
 # PR body is the archive. See the hermes-agent-dev skill's
 # pr-infographic-workflow reference (storage rule + lapse #8 / #COMMIT-1).
 infographic/
+
+# Local build caches / portable build outputs (keep inside repo tree, never push)
+.cache/
+.npm-cache/
+apps/desktop/release-portable-build/
+apps/desktop/tmp/
+*.lnk
